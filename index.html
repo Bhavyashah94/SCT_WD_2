@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Stopwatch</h1>
+            <div class="spacer"></div>
+            <button id="themeToggle">🌙</button>
+        </div>
+
+        <div class="timers">
+            <div class="time-block">
+                <label>Total Time</label>
+                <div id="total">00:00:00.000</div>
+            </div>
+            <div class="time-block">
+                <label>Lap Time</label>
+                <div id="lapTime">00:00:00.000</div>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="toggle">Start</button>
+            <button id="lap">Lap</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <div class="laps-container">
+            <div class="lap-headers">
+                <span>Lap</span>
+                <span>Lap Time</span>
+                <span>Total Time</span>
+            </div>
+            <ul id="laps"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
